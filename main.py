@@ -5,7 +5,7 @@ import customer
 app = FastAPI()
 
 app.include_router(orders.router)
-app.include_router(customer.router)   # same pattern in customer.py
+app.include_router(customer.router)
 
 @app.get("/")
 def root():
